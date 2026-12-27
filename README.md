@@ -138,8 +138,8 @@ Charge         : 60.00 taka
 |------|------------|
 | Raiyan Bin Zaman | *add ID* |
 | Ayash | *add full name and ID* |
-| Daiyan Tasif  | *2633079042* |
-| *Member 4* | *add ID* |
+| Daiyan Tasif  | 2633079042 |
+| Rafin Ahsan Dhrubo | 2632366042 |
 
 ## License
 
