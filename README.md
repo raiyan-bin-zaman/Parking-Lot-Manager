@@ -137,7 +137,7 @@ Charge         : 60.00 taka
 | Name | Student ID |
 |------|------------|
 | Raiyan Bin Zaman | 2631911042 |
-| Ayash | *add full name and ID* |
+| Ayash | 2632415042 |
 | Daiyan Tasif  | 2633079042 |
 | Rafin Ahsan Dhrubo | 2632366042 |
 
