@@ -421,17 +421,17 @@ void swap_records(int a, int b)
     records[b] = temp;
 }
 
-/* bubble sort - biggest charge first (same as Version 5) */
+/* sort-decsending */
 void sort_by_charge(void)
 {
     int i, j;
 
     for(i = 0; i < n - 1; i++)
     {
-        for(j = 0; j < n - 1 - i; j++)
+        for(j = i + 1; j < n; j++)
         {
-            if(records[j].charge < records[j + 1].charge)
-                swap_records(j, j + 1);
+            if(records[i].charge < records[j].charge)
+                swap_records(i, j);
         }
     }
 }
