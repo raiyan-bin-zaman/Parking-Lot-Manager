@@ -509,7 +509,7 @@ void save_to_file(void)
 
     for(i = 0; i < n; i++)
     {
-        fprintf(fp, " SLOT NO. :%d\n Vahicle Number:%s\n Vehicle Type:%d\n Minute IN:%d\n Minute OUT:%d\n Charge:%.2f\n Date:%d-%d-%d",
+        fprintf(fp, " SLOT NO. :%d\n Vehicle Number:%s\n Vehicle Type:%d\n Minute IN:%d\n Minute OUT:%d\n Charge:%.2f\n Date:%d-%d-%d",
                 records[i].slotno, records[i].number, records[i].type,
                 records[i].minutein, records[i].minuteout, records[i].charge,
                 records[i].date.day, records[i].date.month, records[i].date.year);
